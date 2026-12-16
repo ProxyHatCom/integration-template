@@ -4,7 +4,7 @@ Copy to the repo root and fill in the `<…>` parts. Keep it under 40 lines.
 
 ## What this is
 `<tool>-proxyhat` routes <tool> through the ProxyHat residential/mobile gateway
-(`gate.proxyhat.com`: HTTP `8080`, SOCKS5 `1080` — use `socks5h://` so DNS resolves remotely).
+(`gate.proxyhat.com`: HTTP `8080`, SOCKS5 `1080`; use `socks5h://` where the client supports it (Chromium/Playwright/Puppeteer don't — use `http://`)).
 It depends on the `proxyhat` SDK for the username grammar; do not re-implement it.
 
 ## Install and test

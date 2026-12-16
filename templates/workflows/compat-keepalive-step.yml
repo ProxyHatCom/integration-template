@@ -2,6 +2,7 @@
 # and this as the FIRST step of the job. GitHub disables scheduled workflows after
 # 60 days without repo activity; re-enabling the workflow on each run resets the timer.
       - name: Keepalive (re-enable this workflow so GitHub does not auto-disable it after 60 days of inactivity)
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/compat.yml/enable"
