@@ -33,6 +33,7 @@ upstream releases → Renovate PR → CI + compat matrix (tests vs latest)
 ```
 <tool>-proxyhat/
 ├── README.md            # standard sections + badges (CI, compat, npm/PyPI, MIT)
+├── AGENTS.md            # from templates/AGENTS.md
 ├── LICENSE              # MIT © ProxyHat
 ├── src/…                # the integration (thin, deep, tested)
 ├── test|tests/…         # mock the network & SDK; test URL/config building, sticky vs rotating, geo, creds
